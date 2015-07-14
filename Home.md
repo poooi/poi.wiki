@@ -5,8 +5,8 @@
   * 一些黑科技
   * 常见问题
 
-## 2. [目前的插件列表]
+## 2. [目前的插件列表](https://github.com/yudachi/poi/wiki/%E5%8F%AF%E9%80%89%E6%8F%92%E4%BB%B6%E5%88%97%E8%A1%A8)
 
 ## 3. 开发者
   * 代码结构
-  * [插件开发文档]
+  * [插件开发文档](https://github.com/yudachi/poi/blob/master/docs/plugin-cn.md)
