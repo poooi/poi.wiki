@@ -1,7 +1,7 @@
 # 目录
 
 ## 1. [用户指南](https://github.com/yudachi/poi/wiki/%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97)
-  * 各种设置
+  * [各种设置](https://github.com/yudachi/poi/wiki/%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97#%E5%90%84%E7%A7%8D%E8%AE%BE%E7%BD%AE)
   * [一些黑科技](https://github.com/yudachi/poi/wiki/隐藏功能)
   * [常见问题](https://github.com/yudachi/poi/wiki/常见问题)
 
