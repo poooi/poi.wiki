@@ -2,6 +2,7 @@
 
 - 本体
  - [ ] gulp refactoring: 打包自动化
+ - [ ] 去掉 Shadowsockets
 - 插件
  - [ ] DYK: 上线
  - [ ] 近代化改修: 上线
