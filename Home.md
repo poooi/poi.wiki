@@ -10,7 +10,5 @@
 ## 3. 开发者相关
   * 代码结构
   * [插件开发文档](https://github.com/yudachi/poi/blob/master/docs/plugin-cn.md)
-  * 其他工具
-    - [一键生成poi.app](https://github.com/yudachi/poi/wiki/poi一键生成工具)
   * [新版本发布流程](https://github.com/poooi/poi/wiki/%E6%96%B0%E7%89%88%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
   * [Roadmaps](https://github.com/poooi/poi/wiki/Roadmap)
