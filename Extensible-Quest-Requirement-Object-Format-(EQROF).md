@@ -15,10 +15,13 @@ PRE_ACTION := {
   ships: [ PRE_ACTION_SHIP ],
   size: NUM_LIMIT,
 } | {
+  type: 'or',
+  terms: [ PRE_ACTION ],
 }
 
 PRE_ACTION_SHIP := {
   id: INT,
+  category: [ INT ],
   flagship: BOOL,
   equips: [ PRE_ACTION_EQUIPS ]
 }
