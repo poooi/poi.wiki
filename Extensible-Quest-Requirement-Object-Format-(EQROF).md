@@ -13,7 +13,7 @@ PRE_ACTION := {
   type: 'fleet',
   fleetId: 1 | .. | 4,
   ships: [ PRE_ACTION_SHIP ],
-  shipNum: NUM_LIMIT,
+  size: NUM_LIMIT,
 } | {
 }
 
