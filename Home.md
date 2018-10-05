@@ -63,6 +63,6 @@ Poi 的自动更新不会删除游戏数据，但是会将 Poi 安装目录删�
 请阅读[快速上手使用](https://github.com/poooi/poi/wiki/QuickStart)
 
 ## 扩展阅读
-  * [一些黑科技](https://github.com/yudachi/poi/wiki/隐藏功能)
+  * [一些黑科技](https://github.com/poooi/poi/wiki/HiddenFeatures)
   * [常见问题](https://github.com/yudachi/poi/wiki/FAQ)
-  * [隐藏配置列表](https://github.com/poooi/poi/wiki/%E9%9A%90%E8%97%8F%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8)
+  * [隐藏配置列表](https://github.com/poooi/poi/wiki/HiddenFlags)
