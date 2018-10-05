@@ -2,3 +2,4 @@
 - [快速上手使用](https://github.com/poooi/poi/wiki/QuickStart)
 - 设置与自定义
   - [界面](https://github.com/poooi/poi/wiki/InterfaceSetup)
+  - [网络](https://github.com/poooi/poi/wiki/NetworkSetup)
