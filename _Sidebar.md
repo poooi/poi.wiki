@@ -3,3 +3,4 @@
 - 设置与自定义
   - [界面](https://github.com/poooi/poi/wiki/InterfaceSetup)
   - [网络](https://github.com/poooi/poi/wiki/NetworkSetup)
+- [常见问题](https://github.com/poooi/poi/wiki/FAQ)
