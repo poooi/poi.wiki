@@ -56,3 +56,6 @@ You've built a plugin? Doesn't find what you need? Something went wrong? Feel fr
 
 [plugin-ezexped](https://github.com/poooi/poi-plugin-ezexped) by [Javran](https://github.com/Javran)
 > Expedition made easy
+
+[plugin-notice-webhook](https://github.com/Taikono-Himazin/poi-plugin-notice-webhook) by [Taikono-Himazin](https://github.com/Taikono-Himazin)
+> Forwards notifications for expeditions, dockings, and construction in Poi to Discord, Slack, and the mobile app
